@@ -1,10 +1,24 @@
 # Changelog
 
+## [0.2.0] - 2026-12-20
+
+### Added
+- Player tutorial in the driving school window.
+
+### Files
+- `CHANGELOG.md`, `fxmanifest.lua`
+- `locales/en.json`, `locales/hu.json`
+- `web/*`
+
 ## [0.1.1] - 2026-12-20
 
 ### Fixed
 - Pages can no longer stay empty when you switch between them very fast.
 - Small windows without a logo do not show the same icon twice in the header.
+
+### Files
+- `CHANGELOG.md`, `fxmanifest.lua`
+- `web/*`
 
 ## [0.1.0] - 2026-12-19
 - First version: driving school (A, B, C) and flight school (helicopter, plane).
@@ -25,3 +39,11 @@
 - The exam vehicle can keep its factory paint.
 - The exam vehicle is made by the server, and the fee goes back when it is lost before the first task.
 - Languages: Hungarian and English.
+
+### Files
+- `fxmanifest.lua`
+- `client/*`
+- `server/*`
+- `shared/*`
+- `locales/*.json`
+- `web/*`
