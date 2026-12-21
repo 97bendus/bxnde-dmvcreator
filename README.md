@@ -4,7 +4,7 @@
 
 **Driving and flight schools with theory and practical exams, route editor and an examiner who talks.**
 
-![version](https://img.shields.io/badge/version-0.2.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-HU%20%2F%20EN-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
+![version](https://img.shields.io/badge/version-0.3.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-HU%20%2F%20EN-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
 
 </div>
 
@@ -34,7 +34,7 @@ Driving and flight schools for FiveM: theory and practical exams, realistic rout
 ## Requirements
 
 - [oxmysql](https://github.com/overextended/oxmysql)
-- bxnde-bridge 0.26.0 or newer
+- bxnde-bridge 0.29.0 or newer (and bxnde-interface 0.7.0 for the 3D texts)
 - A framework: QBCore, Qbox, ESX or qs-core
 - OneSync
 - Optional: bxnde-dmvcreator-props (full prop list), an ElevenLabs account (voice)
