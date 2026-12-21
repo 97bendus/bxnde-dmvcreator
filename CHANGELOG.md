@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.3.0] - 2026-12-21
+
+### Changed
+- The route, the hover point, the walking points and the editor points are shown with 3D texts instead of GTA markers. Flight rings and the parking bay stay.
+- The marker style setting is removed.
+- Smoother click animation: it always plays to the end, also when the window or the page changes, and pressed buttons come back softly.
+- Requires bxnde-bridge 0.29.0 or newer.
+
+### Files
+- `CHANGELOG.md`, `README.md`, `fxmanifest.lua`
+- `client/modules/editor.lua`
+- `client/modules/exam.lua`
+- `client/modules/marker.lua`
+- `locales/en.json`, `locales/hu.json`
+- `web/*`
+
 ## [0.2.0] - 2026-12-20
 
 ### Added
